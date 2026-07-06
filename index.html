@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vanshika | A Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="night-sky">
+        <canvas id="starCanvas"></canvas>
+        <div class="moon"></div>
+        <div class="aurora"></div>
+        <div class="mouse-glow" id="mouseGlow"></div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Loading Screen -->
+    <section id="loading-screen" class="active">
+        <div class="loader-content">
+            <div class="luxury-loader"></div>
+            <p id="loading-text">Preparing something magical...</p>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section id="intro">
+        <div class="glass-card central-content">
+            <h2 id="intro-text" class="typewriter"></h2>
+            <button class="premium-btn ripple" onclick="startExperience()">Begin The Journey ✨</button>
+        </div>
+    </section>
+
+    <!-- Section 2: Main Birthday Greeting -->
+    <section id="greeting">
+        <div class="glass-card float-anim">
+            <h1 class="glow-text">Happy Birthday</h1>
+            <h1 class="name-text">Vanshika</h1>
+            <p class="sub-text">A day as beautiful as your soul.</p>
+            <button class="premium-btn" onclick="nextSection('gallery')">See Your Memories →</button>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery">
+        <div class="gallery-container">
+            <div class="glass-card gallery-card">
+                <div class="photo-frame">
+                    <img id="gallery-img" src="photo1.jpg" alt="Memory">
+                    <div class="sparkles-overlay"></div>
+                </div>
+                <div class="caption-box">
+                    <p id="gallery-caption" class="typewriter-gallery"></p>
+                </div>
+                <button class="next-photo-btn" onclick="nextPhoto()">Next Memory ➔</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Letter Section -->
+    <section id="letter-section">
+        <div class="envelope-wrapper" onclick="openLetter()">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="body"></div>
+                <div class="letter">
+                    <h3>Happy Birthday Vanshika</h3>
+                    <p>Thank you for being such a wonderful person.</p>
+                    <p>I hope your life is filled with happiness, peace, success, love, beautiful memories and endless smiles.</p>
+                    <p>Never stop smiling. Keep shining.</p>
+                    <p>Stay exactly the wonderful person you are.</p>
+                    <p>Happy Birthday once again.</p>
+                    <p class="signature">— Devansh</p>
+                </div>
+            </div>
+            <p class="tap-hint">Tap to open the letter</p>
+        </div>
+        <button class="premium-btn letter-next-btn" style="display:none;" onclick="nextSection('gift-section')">Open Your Gift 🎁</button>
+    </section>
+
+    <!-- Gift Section -->
+    <section id="gift-section">
+        <div class="gift-container" id="giftBox" onclick="unboxGift()">
+            <div class="gift-lid"></div>
+            <div class="gift-box-main"></div>
+            <div class="gift-ribbon"></div>
+        </div>
+        <h2 class="gift-hint">A small surprise for you... Click to open</h2>
+        <canvas id="fireworksCanvas"></canvas>
+    </section>
+
+    <!-- Final Screen -->
+    <section id="final-screen">
+        <div class="glass-card large-card fade-in">
+            <h1 class="glow-text">Happy Birthday<br>Vanshika 💜</h1>
+            <div class="final-messages">
+                <p>May every dream come true.</p>
+                <p>May every smile stay forever.</p>
+                <p>May your life always stay beautiful.</p>
+                <p>Thank you for existing.</p>
+            </div>
+            <p class="signature">— Devansh</p>
+            <button class="premium-btn secret-trigger" onclick="startSecretEnding()">One Last Surprise ✨</button>
+        </div>
+    </section>
+
+    <!-- Secret Ending -->
+    <section id="secret-ending">
+        <div id="star-field-interactive"></div>
+        <div id="star-message" class="glass-caption">Click the glowing stars...</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
